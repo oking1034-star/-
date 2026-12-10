@@ -1,0 +1,21 @@
+{
+  "name": "ليلة العائلة - لعبة جماعية",
+  "short_name": "ليلة العائلة",
+  "description": "لعبة تحديات عائلية جماعية من 2 إلى 10 لاعبين، فردي أو فريقين.",
+  "start_url": "/play",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f0c24",
+  "theme_color": "#8b5cf6",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

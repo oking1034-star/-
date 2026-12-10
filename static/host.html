@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b5cf6" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg" />
+  <title>ليلة العائلة - الشاشة الرئيسية</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="brand-header">
+      <div class="brand-title">
+        <div class="logo-badge">🎉</div>
+        <div>
+          <div>ليلة العائلة</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">الشاشة الرئيسية (المضيف)</div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+        <span id="connStatus" class="glass-pill">🟢 متصل</span>
+        <button id="soundToggle" class="btn btn-ghost btn-sm" type="button">🔊 الصوت: يعمل</button>
+        <button id="resetRoomBtn" class="btn btn-ghost btn-sm hidden" type="button">🏠 إنهاء والعودة للوبي</button>
+      </div>
+    </header>
+
+    <div id="hostError" class="error-toast hidden"></div>
+    <main id="hostRoot"></main>
+  </div>
+
+  <script src="/static/pwa.js"></script>
+  <script src="/static/host.js"></script>
+</body>
+</html>

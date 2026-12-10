@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b5cf6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ليلة العائلة" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg" />
+  <link rel="apple-touch-icon" href="/static/icon.svg" />
+  <title>ليلة العائلة - لعبة جماعية</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container" style="min-height: 100dvh; display: grid; place-items: center;">
+    <div class="card" style="max-width: 680px; width: 100%; text-align: center; padding: 34px 26px;">
+      <div style="font-size: 3.4rem; margin-bottom: 10px;">🎉🏡🎲</div>
+      <h1 style="margin: 0 0 10px; font-size: 2.2rem; font-weight: 900;">ليلة العائلة</h1>
+      <p style="margin: 0 0 24px; color: var(--text-muted); font-size: 1.1rem; line-height: 1.7;">
+        لعبة تحديات عائلية جماعية من <strong>2 إلى 10 لاعبين</strong>، فردي أو فريقين،
+        شاشة رئيسية للعرض وكل لاعب ينضم من جواله.
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+        <a href="/host" class="btn btn-lg" style="flex-direction: column; padding: 24px 18px; gap: 8px;">
+          <span style="font-size: 2rem;">📺</span>
+          <span>إنشاء غرفة (الشاشة الرئيسية)</span>
+          <span style="font-size: 0.85rem; opacity: 0.85; font-weight: 600;">للتلفاز أو اللابتوب أو الآيباد</span>
+        </a>
+
+        <a href="/play" class="btn btn-success btn-lg" style="flex-direction: column; padding: 24px 18px; gap: 8px;">
+          <span style="font-size: 2rem;">📱</span>
+          <span>الدخول لغرفة كلاعب</span>
+          <span style="font-size: 0.85rem; opacity: 0.85; font-weight: 600;">من جوالك برمز الغرفة</span>
+        </a>
+      </div>
+
+      <div style="margin-top: 18px;">
+        <button type="button" data-pwa-install class="btn btn-warning hidden" style="width:100%;">
+          📲 تثبيت اللعبة كتطبيق على الجوال
+        </button>
+      </div>
+
+      <div style="margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <span class="glass-pill">🧠 أسئلة سريعة</span>
+        <span class="glass-pill">🙊 لا تقلها!</span>
+        <span class="glass-pill">🎭 تمثيل صامت</span>
+        <span class="glass-pill">🔢 خمن الرقم</span>
+        <span class="glass-pill">🗳️ مين في العائلة؟</span>
+      </div>
+    </div>
+  </div>
+  <script src="/static/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: family-night-game
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    healthCheckPath: /health

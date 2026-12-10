@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#8b5cf6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ليلة العائلة" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg" />
+  <link rel="apple-touch-icon" href="/static/icon.svg" />
+  <title>ليلة العائلة - شاشة اللاعب</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="mobile-container">
+    <header style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px;">
+      <div style="display:flex; align-items:center; gap:8px; font-weight:900; font-size:1.15rem;">
+        <span>🎉</span>
+        <span>ليلة العائلة</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button type="button" data-pwa-install class="btn btn-warning btn-sm hidden">📲 تثبيت</button>
+        <span id="playerConn" class="glass-pill" style="font-size:0.8rem;">🟢 متصل</span>
+      </div>
+    </header>
+
+    <div id="playerError" class="error-toast hidden"></div>
+    <main id="playerRoot" style="flex:1; display:flex; flex-direction:column;"></main>
+  </div>
+
+  <script src="/static/pwa.js"></script>
+  <script src="/static/play.js"></script>
+</body>
+</html>
